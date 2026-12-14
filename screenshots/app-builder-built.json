@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Orthogonal Atlas",
+      "hasCanvas": false,
+      "bodyTextLen": 3347,
+      "bodyTextHash": "ab0e4530afe1b084e3bb0530f77f76b2e5bdfaac074dbd6b73b4aee1d984553e",
+      "bodyTextPrefix": "MÖBII³US / DOINBETTER Orthogonal Atlas 19 prototypes. Eight jobs",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Orthogonal Atlas",
+      "hasCanvas": false,
+      "bodyTextLen": 1976,
+      "bodyTextHash": "a8c21c513d678a8357c813c4f3dfefc921b7f708d986b80bff3a08a3fb2d9686",
+      "bodyTextPrefix": "MÖBII³US / DOINBETTER Orthogonal Atlas 19 prototypes. Eight jobs",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

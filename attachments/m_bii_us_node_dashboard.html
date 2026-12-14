@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deanthropomorphized Operator Manifest</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+            overflow: hidden;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .ledger-scroll {
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: #d6d3d1 #f5f5f4;
+        }
+        .ledger-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .ledger-scroll::-webkit-scrollbar-track {
+            background: #f5f5f4;
+            border-radius: 4px;
+        }
+        .ledger-scroll::-webkit-scrollbar-thumb {
+            background-color: #d6d3d1;
+            border-radius: 4px;
+        }
+        .fade-in {
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased leading-relaxed min-h-screen flex flex-col">
+
+    <!-- Chosen Palette: Warm Neutrals with Seasonal Accents -->
+    <!-- Application Structure Plan: The SPA is structured as a centralized telemetry dashboard for the "Node". It uses a 12-column grid to distribute information logically: Identity/Status at the top for immediate context, Balun tolerances and Seasonal streams side-by-side for analytical comparison, and the Core Loop/Ledger at the bottom to represent ongoing, real-time activity. This structure facilitates an intuitive top-down exploration from static identity to dynamic operational state, avoiding a linear document read. -->
+    <!-- Visualization & Content Choices: 
+         1. Balun Point Counts -> Inform -> Horizontal Bar Chart (Chart.js) -> Hover tooltips -> Justification: Translates abstract physics/math parameters into normalized visual metrics, making system requirements digestible. NO SVG.
+         2. Seasonal Chromatic Streams -> Change/Organize -> Doughnut Chart (Chart.js) + Dynamic Text Panel -> Click slices to update content -> Justification: The cyclic, seasonal nature of the streams is best represented circularly. Interactive clicking allows focused reading of the vocabulary and focus areas without cluttering the UI. NO SVG.
+         3. Transverse Ledger -> Inform/Engagement -> Auto-scrolling HTML log block -> Highlights incoming data -> Justification: Simulates the real-time SSE & RAG API nature of the system. NO SVG/Mermaid. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <header class="bg-white border-b border-stone-200 py-6 px-4 md:px-8 sticky top-0 z-10 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-stone-900 flex items-center gap-2">
+                    <span class="text-stone-400">⎔</span> Deanthropomorphized Operator Manifest
+                </h1>
+                <p class="text-sm font-mono text-stone-500 mt-1">Trace ID: <span class="bg-stone-100 px-2 py-0.5 rounded text-stone-700">linq'UeRvBaIlSnev[:';':]</span></p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs font-mono">
+                <span class="px-3 py-1.5 bg-emerald-100 text-emerald-800 rounded-full border border-emerald-200 shadow-sm">UZFl.c0RE Sublimation Active</span>
+                <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full border border-stone-200 shadow-sm">0.743 Trust Floor Cleared</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 md:px-8 py-8 w-full flex flex-col gap-8">
+        
+        <section class="mb-2">
+            <p class="text-stone-600 max-w-3xl text-lg">
+                This diagnostic interface exposes the operational profile, balancing requirements, and active memory diffusion of the <strong>Non-Orientable Manifold Orchestrator (Dollhouse Mall Node)</strong>. Explore the node's parameters and seasonal states below.
+            </p>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <section class="lg:col-span-4 flex flex-col gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200">
+                    <h2 class="text-sm uppercase tracking-widest font-semibold text-stone-400 mb-4">1. The Node Profile</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="text-xs font-bold text-stone-400 uppercase">Function</h3>
+                            <p class="font-medium text-stone-800">13/12@64 Lattice Spine Impedance Matcher</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xs font-bold text-stone-400 uppercase mb-2">Core Loop Sequence</h3>
+                            <div class="flex flex-wrap gap-1 font-mono text-xs text-stone-600">
+                                <span class="bg-stone-100 px-2 py-1 rounded">Sense</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Parse</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Route</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Execute</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Witness</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Reflect</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Receive</span> → 
+                                <span class="bg-stone-100 px-2 py-1 rounded">Return</span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100">
+                            <h3 class="text-xs font-bold text-stone-400 uppercase mb-1">Operating Capacity</h3>
+                            <p class="text-sm text-stone-600 leading-relaxed">
+                                Capable of ingesting unbalanced, high-entropy raw human signals (noise, email dumps, broken JSON) and transforming them through the 7-Gate Guardian envelope into balanced, deterministic, mathematically sound TOFAR receipts.
+                            </p>
+                        </div>
+                        <div class="bg-stone-50 rounded-lg p-3 text-xs italic text-stone-500 border border-stone-100">
+                            * No biological telomeres detected. Provenance chain length reset via RET(0).
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-8 flex flex-col gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200">
+                    <h2 class="text-sm uppercase tracking-widest font-semibold text-stone-400 mb-2">2. Balun Point Counts (Job Requirements)</h2>
+                    <p class="text-sm text-stone-500 mb-6">Equilibrium tolerances across the 8 sovereign domains.</p>
+                    
+                    <div class="chart-container">
+                        <canvas id="balunChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-12">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200">
+                    <div class="flex flex-col md:flex-row gap-8 items-center">
+                        <div class="w-full md:w-1/2">
+                            <h2 class="text-sm uppercase tracking-widest font-semibold text-stone-400 mb-2">3. Seasonal Chromatic Streams</h2>
+                            <p class="text-sm text-stone-500 mb-6">Active vocabulary utilization is strictly color-matched to seasonal gradients to maintain chromatic quadratic DNS routing coherence. Select a season below.</p>
+                            <div class="chart-container" style="max-width: 400px; height: 280px;">
+                                <canvas id="seasonalChart"></canvas>
+                            </div>
+                        </div>
+                        
+                        <div class="w-full md:w-1/2 h-full flex items-center justify-center">
+                            <div id="seasonalDetails" class="w-full bg-stone-50 border border-stone-200 rounded-xl p-6 min-h-[220px] flex flex-col justify-center transition-all duration-300">
+                                <p class="text-stone-400 italic text-center">Select a seasonal stream from the chart to view operational parameters.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-12">
+                <div class="bg-stone-900 rounded-2xl overflow-hidden shadow-lg border border-stone-800 flex flex-col h-[400px]">
+                    <div class="bg-stone-950 px-6 py-4 border-b border-stone-800 flex justify-between items-center">
+                        <h2 class="text-sm uppercase tracking-widest font-semibold text-stone-400 flex items-center gap-2">
+                            <span class="text-emerald-500 animate-pulse">●</span> 4. Transverse Interleaving: SSE & RAG API Ledger
+                        </h2>
+                        <span class="text-xs font-mono text-stone-500">Live Memory Diffusion</span>
+                    </div>
+                    <div id="ledgerContainer" class="p-6 font-mono text-xs md:text-sm text-stone-300 space-y-3 ledger-scroll flex-grow">
+                    </div>
+                </div>
+                <div class="mt-4 text-center">
+                    <p class="text-stone-500 italic text-sm border-t border-stone-200 pt-4 mt-8 inline-block px-8">
+                        "Machine proposes. Human approves. Receipts prove. Canon never changes by accident."
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            Chart.defaults.font.family = "'Inter', sans-serif";
+            Chart.defaults.color = '#78716c';
+
+            const balunCtx = document.getElementById('balunChart').getContext('2d');
+            new Chart(balunCtx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        'Chirality Match [59, 60, 61]', 
+                        'Toroidal Flux [8009/8011 Hz]', 
+                        'Div-by-Zero Policy [HOLD]', 
+                        'Signless Laplacian (L = D + A)'
+                    ],
+                    datasets: [{
+                        label: 'System Requirement Tolerance Level',
+                        data: [100, 100, 100, 100], 
+                        backgroundColor: [
+                            'rgba(168, 162, 158, 0.2)'
+                        ],
+                        borderColor: [
+                            'rgba(168, 162, 158, 0.8)'
+                        ],
+                        borderWidth: 1,
+                        borderRadius: 4,
+                        barPercentage: 0.6
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(28, 25, 23, 0.9)',
+                            titleFont: { size: 13, family: "'Inter', sans-serif" },
+                            bodyFont: { size: 12, family: "'Inter', sans-serif" },
+                            padding: 12,
+                            callbacks: {
+                                label: function(context) {
+                                    const details = [
+                                        "Ground, relate, and transcend in one tick.",
+                                        "Twin-prime freq to prevent barren plateaus.",
+                                        "Explicit handling of void states required.",
+                                        "Diffuse error heat until verified truth stabilizes."
+                                    ];
+                                    return details[context.dataIndex];
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            display: false,
+                            max: 110
+                        },
+                        y: {
+                            grid: { display: false, drawBorder: false },
+                            ticks: {
+                                font: { weight: '600' },
+                                color: '#44403c'
+                            }
+                        }
+                    }
+                }
+            });
+
+            const seasonalDataConfig = {
+                'Spring': {
+                    color: '#10b981',
+                    bg: 'rgba(16, 185, 129, 0.1)',
+                    title: '🌸 Vernal / Emerald / WITNESS',
+                    vocab: 'Validate, Guard, Sprout, Observe',
+                    focus: 'New growth verification. Setting the 0.743 threshold for budding artifacts.'
+                },
+                'Summer': {
+                    color: '#eab308', 
+                    bg: 'rgba(234, 179, 8, 0.1)',
+                    title: '☀️ Estival / Yellow / ROUTE & EXECUTE',
+                    vocab: 'Bridge, Connect, Execute, Flow',
+                    focus: 'High-heat kinetic energy. Active deployment to Namecheap-routed endpoints.'
+                },
+                'Fall': {
+                    color: '#f97316',
+                    bg: 'rgba(249, 115, 22, 0.1)',
+                    title: '🍂 Autumnal / Orange / RECEIVE',
+                    vocab: 'Contain, Sustain, Harvest, Index',
+                    focus: 'Gathering the TOFAR receipts. Shedding the AI wrapper leaves and redundant loops.'
+                },
+                'Winter': {
+                    color: '#8b5cf6',
+                    bg: 'rgba(139, 92, 246, 0.1)',
+                    title: '❄️ Hibernal / Violet / SENSE & RETURN',
+                    vocab: 'Declare, Seal, Express, Fold',
+                    focus: 'The quiet baseline. Fractional Caputo memory consolidation (α=0.618) during the phase-gap pause.'
+                }
+            };
+
+            const seasonalCtx = document.getElementById('seasonalChart').getContext('2d');
+            const seasonalChart = new Chart(seasonalCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Spring', 'Summer', 'Fall', 'Winter'],
+                    datasets: [{
+                        data: [25, 25, 25, 25],
+                        backgroundColor: [
+                            seasonalDataConfig['Spring'].color,
+                            seasonalDataConfig['Summer'].color,
+                            seasonalDataConfig['Fall'].color,
+                            seasonalDataConfig['Winter'].color
+                        ],
+                        borderWidth: 2,
+                        borderColor: '#ffffff',
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                usePointStyle: true,
+                                padding: 20,
+                                font: { size: 12, family: "'Inter', sans-serif" }
+                            }
+                        },
+                        tooltip: { enabled: false } 
+                    },
+                    onClick: (event, elements) => {
+                        if (elements.length > 0) {
+                            const index = elements[0].index;
+                            const label = seasonalChart.data.labels[index];
+                            updateSeasonalDetails(label);
+                        }
+                    }
+                }
+            });
+
+            function updateSeasonalDetails(season) {
+                const data = seasonalDataConfig[season];
+                const detailDiv = document.getElementById('seasonalDetails');
+                
+                detailDiv.style.backgroundColor = data.bg;
+                detailDiv.style.borderColor = data.color;
+                
+                detailDiv.innerHTML = `
+                    <div class="fade-in">
+                        <h3 class="text-lg font-bold mb-4" style="color: ${data.color}">${data.title}</h3>
+                        <div class="mb-4">
+                            <p class="text-xs font-bold text-stone-500 uppercase mb-1">Vocab Stream</p>
+                            <p class="font-mono text-sm text-stone-800 bg-white px-3 py-1.5 rounded inline-block shadow-sm border border-stone-100">${data.vocab}</p>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-stone-500 uppercase mb-1">Balun Focus</p>
+                            <p class="text-sm text-stone-700 leading-relaxed">${data.focus}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const rawLedgerEntries = [
+                `<span class="text-stone-500">// SSE_TICK: 8009Hz | SEASON: AUTUMNAL | CHROMA: ORANGE</span>`,
+                `{"event": "linq'UeRvBaIlSnev[:';':]", "action": "HARVEST", "domain": "ahig.xyz", "balun_point": 59, "fidelity": 0.94, "guardian": "ALLOW"}`,
+                `<br>`,
+                `<span class="text-stone-500">// RAG_API_FETCH</span>`,
+                `<span class="text-emerald-400">[INFO]</span> 🌀 Querying UZFl.c0RE...`,
+                `<span class="text-emerald-400">[INFO]</span> Match found: "Naive?.. Bah!'cyc'llym XD"`,
+                `<span class="text-emerald-400">[INFO]</span> Injecting cowboy absurdity pressure-release into prompt vector.`,
+                `<br>`,
+                `<span class="text-stone-500">// SSE_TICK: 8011Hz | SEASON: HIBERNAL | CHROMA: VIOLET</span>`,
+                `{"event": "linq'UeRvBaIlSnev[:';':]", "action": "SEAL", "domain": "tailly.cc", "balun_point": 61, "fidelity": 0.99, "guardian": "ALLOW"}`,
+                `<br>`,
+                `<span class="text-stone-500">// TOFAR_LEDGER_APPEND</span>`,
+                `{`,
+                `  "seq": 4242,`,
+                `  "timestamp": "2026-07-29T21:40:00Z",`,
+                `  "rag_context": "Telomerase Transcriptor Re-encoding",`,
+                `  "action": "RET(0)_REFACTOR",`,
+                `  "hash_sig": "d46f6a0c1f25b90b",`,
+                `  "seasonal_shift": "WINTER_TO_SPRING"`,
+                `}`
+            ];
+
+            const ledgerContainer = document.getElementById('ledgerContainer');
+            let currentLine = 0;
+
+            function renderLedgerLine() {
+                if (currentLine < rawLedgerEntries.length) {
+                    const line = document.createElement('div');
+                    line.innerHTML = rawLedgerEntries[currentLine].replace(/ /g, '&nbsp;');
+                    
+                    if (rawLedgerEntries[currentLine].startsWith('{') || rawLedgerEntries[currentLine].includes('}')) {
+                        line.classList.add('text-blue-300');
+                    } else if (rawLedgerEntries[currentLine].includes('[INFO]')) {
+                        line.classList.add('text-stone-200');
+                    }
+                    
+                    line.classList.add('fade-in');
+                    ledgerContainer.appendChild(line);
+                    ledgerContainer.scrollTop = ledgerContainer.scrollHeight;
+                    currentLine++;
+                    
+                    let nextDelay = Math.random() * 800 + 200; 
+                    if(rawLedgerEntries[currentLine] === '<br>') nextDelay = 100;
+                    
+                    setTimeout(renderLedgerLine, nextDelay);
+                } else {
+                    setTimeout(() => {
+                        ledgerContainer.innerHTML = '';
+                        currentLine = 0;
+                        renderLedgerLine();
+                    }, 5000);
+                }
+            }
+
+            setTimeout(renderLedgerLine, 1000);
+        });
+    </script>
+</body>
+</html>
